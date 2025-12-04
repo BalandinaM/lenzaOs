@@ -1,0 +1,19 @@
+.button {
+	background:  #407ec9;
+  border-radius: 8px;
+  padding: 10px 12px 10px 12px;
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+
+	color:  #ffffff;
+  text-align: left;
+  font-family:  "Lato-Bold", sans-serif;
+  font-size:  15px;
+  line-height:  20px;
+  font-weight:  700;
+	text-transform: uppercase;
+}
